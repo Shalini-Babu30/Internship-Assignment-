@@ -1,0 +1,21 @@
+ML Idea Generator
+1. College
+Problem: Predict student performance
+Input → Output: Attendance, marks, study hours → Final grade prediction
+2. Healthcare
+Problem: Disease prediction
+Input → Output: Symptoms, age, medical history → Possible disease
+3. Shopping
+Problem: Product recommendation system
+Input → Output: User search history, past purchases → Suggested products
+4. College (Library)
+Problem: Book recommendation
+Input → Output: Books borrowed, interests → Recommended books
+5. Healthcare
+Problem: Appointment prediction
+Input → Output: Patient history, urgency → Priority scheduling
+6. Shopping
+Problem: Price prediction
+Input → Output: Product demand, season, trends → Predicted price
+
+These examples show how machine learning uses input data to generate useful predictions and recommendations in real-world scenarios.

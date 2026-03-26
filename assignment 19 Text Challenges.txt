@@ -1,0 +1,39 @@
+Step 1: 20 Messy Sentences
+1. hey brooo 😂 wat r u doin??
+2. omg!!! this is sooo coool 😍🔥
+3. i cant beleive this happnd
+4. lol that was funny af 🤣
+5. whr r u rn??
+6. im sooo tireddd 😩
+7. gud mrng!! hv a gr8 day 😊
+8. that movie was littt 🔥🔥
+9. idk what u mean bro
+10. pls snd me d file asap
+11. hahaha that was crazzzyyy 😂
+12. i luv this song sooo much 🎶
+13. y r u late again??
+14. this is nt fair 😤
+15. brb going out 🚶‍♂️
+16. omg i forgott it 😭
+17. thx fr ur help 🙏
+18. cn u help me wid this?
+19. sooo hungry rn 😋
+20. this app is sooo buggy 😒
+
+Step 2: Identify Issues
+Types of issues:
+1. Slang: bro, lol, af, idk, brb, thx
+2. Emojis: 😂 😍 🔥 😩 😤 😭 😋
+3. Typos: beleive, happnd, tireddd, crazzzyyy
+4. Short forms: u, r, rn, pls, snd
+5. Repeated letters: sooo, littt, brooo
+
+Step 3: Preprocessing Needed
+Preprocessing Steps:
+1. Convert text to lowercase
+2. Remove or convert emojis into text
+3. Correct spelling mistakes
+4. Expand short forms (u → you, r → are)
+5. Remove repeated letters (sooo → so)
+6. Remove unnecessary punctuation
+

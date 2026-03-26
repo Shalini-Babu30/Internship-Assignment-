@@ -1,0 +1,24 @@
+Mini Project Proposal
+Title: AI-Based College Recommendation System
+1. Problem Statement
+Students often face difficulty in choosing the right college based on their marks, interests, and location. This project aims to recommend suitable colleges using AI.
+
+2. Dataset
+The dataset will include:
+Student marks / cutoff
+Preferred course
+Location
+College details (rankings, fees, placements)
+Data can be collected from educational websites or public datasets.
+
+3. Algorithm
+Machine learning algorithms like KNN (K-Nearest Neighbors) or recommendation systems can be used to find similar profiles and suggest suitable colleges.
+
+4. Expected Output
+The system will:
+Take student details as input
+Suggest a list of suitable colleges
+Rank colleges based on relevance
+
+5. Conclusion
+This project helps students make better decisions and reduces confusion during college selection using AI.

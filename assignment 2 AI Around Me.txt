@@ -1,0 +1,21 @@
+                           AI Around Me
+1.Google Search
+                  Uses ML to understand user queries and rank results based on relevance and past search behavior.
+2.YouTube Recommendations
+                  ML analyzes watch history, likes, and time spent to suggest videos you are likely to watch.
+3.Instagram Feed
+                  AI shows posts based on your interactions like likes, comments, and shares using ML models.
+4.Google Maps
+                  Uses ML to predict traffic and suggest fastest routes using real-time and historical data.
+5.Voice Assistants            
+                  Uses speech recognition and NLP to understand and respond to voice commands.
+6.Gmail Spam Filter
+                 ML classifies emails as spam or important based on patterns and user behavior.
+7.Netflix Recommendations
+                Uses ML to suggest shows and movies based on viewing history and similar users.
+8.Online Shopping Suggestions
+                Recommends products using ML based on your browsing and purchase history.
+9.Face Unlock 
+                Uses computer vision and ML to recognize and verify your face.
+10.Autocorrect & Predictive Text
+                ML predicts next words and corrects spelling based on typing patterns.
